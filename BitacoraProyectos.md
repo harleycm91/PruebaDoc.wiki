@@ -1,5 +1,5 @@
 # Documentación Técnica de AppSheet Bitácora de Proyectos
-Palabras o frases en _"cursiva"_ explicadas en el punto 10.1 del documento.
+Palabras o frases en _"cursiva"_ explicadas en el punto 10.1 del documento. s
 
 ## 1. Introducción
 Esta aplicación nació gracias a la necesidad de mantener un registro de las visitas semanales a los diferentes proyectos que están relacionados o a cargo de ciertos empleados de Construplaza. 
